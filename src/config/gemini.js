@@ -10,7 +10,7 @@ import {
 
 const MODEL_NAME = "gemini-3-flash-preview";
 //const API_KEY = "AIzaSyAehJDo5GZ-1usUoIQuCZw_bjqyFqcausc"
-const API_KEY = "AIzaSyBApclJ_Ali-6fxtxdU67GsKNWXq-VwlvY"
+const API_KEY = "AIzaSyA_s3J7QF_pqVmc6PrdMQy_Mr6IGrdo45c"
 
 
  async function runChat(prompt){
